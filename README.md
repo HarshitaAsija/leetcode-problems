@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0049-group-anagrams) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0077-combinations) |
 ## Bracket Sequences
 |  |
