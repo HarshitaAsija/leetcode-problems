@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1480-running-sum-of-1d-array) |
+| [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1929-concatenation-of-array) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0131-palindrome-partitioning) |
 | [0357-count-numbers-with-unique-digits](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0357-count-numbers-with-unique-digits) |
+| [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1980-find-unique-binary-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1980-find-unique-binary-string) |
 ## Bracket Sequences
 |  |
