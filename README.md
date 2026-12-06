@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0344-reverse-string) |
 | [0792-number-of-matching-subsequences](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0792-number-of-matching-subsequences) |
+| [1980-find-unique-binary-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1980-find-unique-binary-string) |
 ## Math
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1929-concatenation-of-array) |
+| [1980-find-unique-binary-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1980-find-unique-binary-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/HarshitaAsija/leetcode-problems/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Simulation
 |  |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0706-design-hashmap) |
 | [0792-number-of-matching-subsequences](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0792-number-of-matching-subsequences) |
+| [1980-find-unique-binary-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1980-find-unique-binary-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/HarshitaAsija/leetcode-problems/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Sorting
 |  |
@@ -370,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0131-palindrome-partitioning) |
 | [0357-count-numbers-with-unique-digits](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0357-count-numbers-with-unique-digits) |
+| [1980-find-unique-binary-string](https://github.com/HarshitaAsija/leetcode-problems/tree/master/1980-find-unique-binary-string) |
 ## Bracket Sequences
 |  |
 | ------- |
