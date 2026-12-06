@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0268-missing-number) |
+| [0357-count-numbers-with-unique-digits](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0754-reach-a-number](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0754-reach-a-number) |
 ## Array
 |  |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0152-maximum-product-subarray) |
+| [0357-count-numbers-with-unique-digits](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0435-non-overlapping-intervals](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0435-non-overlapping-intervals) |
 | [0792-number-of-matching-subsequences](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0792-number-of-matching-subsequences) |
 ## Binary Indexed Tree
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0131-palindrome-partitioning) |
+| [0357-count-numbers-with-unique-digits](https://github.com/HarshitaAsija/leetcode-problems/tree/master/0357-count-numbers-with-unique-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
